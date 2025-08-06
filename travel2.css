@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-size: 14px;
+    background: url('https://wallpaperaccess.com/full/902493.jpg');
+
+}
+
+.container {
+    background: white;
+    width: 500px;
+    padding: 30px;
+    margin: 50px auto;
+    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5);
+
+
+}
+
+.container h2 {
+    text-align: center;
+    padding: 30px;
+
+}
+
+.container div {
+    padding: 10px;
+}
+
+.name1 {
+    padding: 10px;
+}
+
+td {
+    padding: 5px;
+
+}
+
+input {
+    padding: 5px;
+    border-radius: 50px;
+}
+
+
+div {
+    margin: auto;
+
+}
+
+
+
+td textarea {
+
+    padding: 10px;
+    border-radius: 50px;
+}
+
+
+.book-btn {
+    background-color: rgb(164, 14, 14);
+    color: white;
+    padding: 10px 20px;
+    transition: 0.4s;
+    border-radius: 8px;
+    margin:0 ;
+
+}
+
+.book-btn:hover {
+    background: rgb(188, 91, 106);
+    border: 1px solid rgb(186, 184, 195);
+}
