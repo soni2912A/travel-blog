@@ -21,12 +21,3 @@ This is a static frontend website for a travel agency. It presents hill-station 
 - CSS  
 - Deployed using Netlify  
 
-## 🚀 Getting Started (for local development)  
-
-To run a local copy of this site:
-
-```bash
-git clone https://github.com/yourusername/your-repo-name.git  
-cd your-repo-name  
-# If it's plain HTML/CSS, just open index.html in a browser  
-open index.html   # (or double-click / right-click → “Open in Browser”)  
